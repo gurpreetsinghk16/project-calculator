@@ -1,0 +1,41 @@
+
+@import url('https://fonts.googleapis.com/css2?family=BBH+Bogle&family=Roboto:ital,wght@0,100..900;1,100..900&family=Uncial+Antiqua&display=swap');
+ 
+ body{
+    background-color: #120b20 ;
+    color: #ffffff ;
+    font-family: "Uncial Antiqua", system-ui;
+    
+}
+
+
+.heading{
+    text-align: center;
+}
+.row{
+    
+}
+.container{
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    margin-top: 15vh;
+
+}
+button{
+    height:70px;
+    width: 70px;
+    border-radius: 10px;
+    margin: 8px;
+    color: #a020f0;
+     border:2px solid #3a2052;
+}
+
+.row input{
+    margin: 0;
+    padding: 15px 5px;
+    border-radius: 11px;
+    font-size: 27px;
+}
